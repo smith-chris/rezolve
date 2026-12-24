@@ -1,3 +1,4 @@
+import { test, expect } from 'vitest';
 import { renderHook, act } from '@testing-library/react-hooks';
 import { makeResolvers } from '../src/index';
 
